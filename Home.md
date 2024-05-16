@@ -4,5 +4,5 @@ PICO Kids, founded by Elie Wurtman in Jerusalem, prioritizes value and project-b
 ## Created By
 - Mosa Salman
 - Mohammad Edkeadik
-- Anas Jamjom
+- Anas Jamjoum
 - Hadeel Halasi
