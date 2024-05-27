@@ -1,6 +1,6 @@
 ## Layers of the web app
 Note categories there are only for study materials
-![image](https://github.com/mosa-salman/robotics-program-portal/assets/55544612/c951beca-025b-4d79-b0db-22db5b779706)
+![image](https://github.com/mosa-salman/robotics-program-portal/assets/55544612/5b772207-9f3a-4154-bbd1-cb5922dfc0fa)
 
 ## Class Diagram
 Notes some of these are not classes like React components
