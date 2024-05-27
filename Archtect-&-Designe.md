@@ -1,4 +1,5 @@
-## Layers of the webapp
+## Layers of the web app
+Note categories there are only for study materials
 ![image](https://github.com/mosa-salman/robotics-program-portal/assets/55544612/c951beca-025b-4d79-b0db-22db5b779706)
 
 ## Class Diagram
