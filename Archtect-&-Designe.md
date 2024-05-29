@@ -5,18 +5,6 @@
 This document provides a detailed overview of the diagram, which outlines the key components of the system and their relationships. The diagram is divided into several packages and three layers containing related components.
 
 ### Layers
-* Repositories Layer and Firebase Services:
-  * This layer contains the various repository services responsible for managing different types of data, such as user, study material, category, and event-related data.
-  * This layer also provides services related to Firebase functionalities, including storage, authentication, payments, and email.
-  * Components in this layer:
-    * UserRepository
-    * StudyMaterialRepository
-    * CategoryRepository
-    * EventRepository
-    * StorageService
-    * AuthService
-    * PaymentServices
-    * MailService
 
 * View Layer:
   * This layer contains the components related to the user interface, such as login, password reset, study material management, events management, user management, category management, and payment management.
@@ -29,6 +17,19 @@ This document provides a detailed overview of the diagram, which outlines the ke
     * User Management
     * Category Management
     * Payment Management
+
+* Repositories Layer and Firebase Services:
+  * This layer contains the various repository services responsible for managing different types of data, such as user, study material, category, and event-related data.
+  * This layer also provides services related to Firebase functionalities, including storage, authentication, payments, and email.
+  * Components in this layer:
+    * UserRepository
+    * StudyMaterialRepository
+    * CategoryRepository
+    * EventRepository
+    * StorageService
+    * AuthService
+    * PaymentServices
+    * MailService
 
 * Firebase Layer:
   * This layer includes the specific Firebase components, such as Firestore, Authentication, Storage Bucket, Stripe, and MailerSend.
