@@ -41,7 +41,7 @@ This document provides a detailed overview of the diagram, which outlines the ke
     * MailerSend
 
 notes: 
- * The Repositories and Firebase Services Layer contains the application-specific services, while the Firebase Services Layer contains the specific Firebase components.
+ * The Repositories and Firebase Services Layer contains the application-specific services, while the Firebase Layer contains the specific Firebase components in the backend.
 
 # Class Diagram Desgin
 Notes some of these are not classes like React components
