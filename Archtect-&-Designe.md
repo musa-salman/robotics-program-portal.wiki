@@ -1,13 +1,48 @@
-## Layers of the web app
-Note categories there are only for study materials
-- There are two main layers:
-  1. View, high view react component.
-  2. Repositories communicate to Firestore and general services: Stripe for payment, firebase authentication, firebase mailing service, and Firebase storage. each one of these communicates with the Firebase backend.
-  3. Firebase backend services.
+# The Webapp Architecture
+![image](https://github.com/mosa-salman/robotics-program-portal/assets/55544612/8d2c6e2b-445c-4e08-9823-c259b77404db)
 
-![image](https://github.com/mosa-salman/robotics-program-portal/assets/55544612/c6c72e6e-8c62-461f-9cb4-522ef6209d69)
+### Overview
+This document provides a detailed overview of the diagram, which outlines the key components of the system and their relationships. The diagram is divided into several packages, each containing related components. Dependencies between components are also documented to show how they interact.
 
-## Class Diagram
+### Layers
+* Repositories Layer and Firebase Services:
+  * This layer contains the various repository services responsible for managing different types of data, such as user, study material, category, and event-related data.
+  * This layer also provides services related to Firebase functionalities, including storage, authentication, payments, and email.
+  * Components in this layer:
+    * UserRepository
+    * StudyMaterialRepository
+    * CategoryRepository
+    * EventRepository
+    * StorageService
+    * AuthService
+    * PaymentServices
+    * MailService
+
+* View Layer:
+  * This layer contains the components related to the user interface, such as login, password reset, study material management, events management, user management, category management, and payment management.
+  * Components in this layer:
+    * Login
+    * Password Reset
+    * Forget Password
+    * Study Material Container
+    * Events Container
+    * User Management
+    * Category Management
+    * Payment Management
+
+* Firebase Layer:
+  * This layer includes the specific Firebase components, such as Firestore, Authentication, Storage Bucket, Stripe, and MailerSend.
+  * Components in this layer:
+    * Firestore
+    * Authentication
+    * Storage Bucket
+    * Stripe
+    * MailerSend
+
+notes: 
+ * The Repositories and Firebase Services Layer contains the application-specific services, while the Firebase Services Layer contains the specific Firebase components.
+
+# Class Diagram
 Notes some of these are not classes like React components
 ![image](https://github.com/mosa-salman/robotics-program-portal/assets/55544612/b6681558-e083-4db8-be84-f4d9d2943a65)
 
