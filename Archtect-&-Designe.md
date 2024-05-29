@@ -2,7 +2,7 @@
 ![image](https://github.com/mosa-salman/robotics-program-portal/assets/55544612/4f91682c-db2d-49b8-bd98-6dee0e61d5a2)
 
 ### Overview
-This document provides a detailed overview of the diagram, which outlines the key components of the system and their relationships. The diagram is divided into several packages, each containing related components. Dependencies between components are also documented to show how they interact.
+This document provides a detailed overview of the diagram, which outlines the key components of the system and their relationships. The diagram is divided into several packages and three layers containing related components.
 
 ### Layers
 * Repositories Layer and Firebase Services:
