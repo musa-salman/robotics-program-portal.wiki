@@ -42,11 +42,11 @@ This document provides a detailed overview of the diagram, which outlines the ke
 notes: 
  * The Repositories and Firebase Services Layer contains the application-specific services, while the Firebase Services Layer contains the specific Firebase components.
 
-# Class Diagram
+# Class Diagram Desgin
 Notes some of these are not classes like React components
 ![image](https://github.com/mosa-salman/robotics-program-portal/assets/55544612/b6681558-e083-4db8-be84-f4d9d2943a65)
 
-## Database
+# Database
 ### Database Collection
 Notes roles are three owner, admin, student, and guest.
 and the owner is different from the admin, the owner can take dangerous actions like deleting admins, adding admins, delete the logs.
