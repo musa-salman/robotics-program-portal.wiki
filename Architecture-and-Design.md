@@ -1,6 +1,6 @@
 # The Webapp Architecture
 ![image](https://github.com/mosa-salman/robotics-program-portal/assets/55544612/4f91682c-db2d-49b8-bd98-6dee0e61d5a2)
-
+NOTE: the Strip service is under decision whether we can use it or use something else.
 ### Overview
 This document provides a detailed overview of the diagram, which outlines the key components of the system and their relationships. The diagram is divided into several packages and three layers containing related components.
 
