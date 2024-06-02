@@ -44,11 +44,16 @@ notes:
  * The Repositories and Firebase Services Layer contains the application-specific services, while the Firebase Layer contains the specific Firebase components in the backend.
 
 # Class Diagram Desgin
-Notes some of these are not classes like React components
-![image](https://github.com/mosa-salman/robotics-program-portal/assets/55544612/b6681558-e083-4db8-be84-f4d9d2943a65)
+Notes some of these are not classes like React components,
+![image](https://github.com/mosa-salman/robotics-program-portal/assets/55544612/a79ae68e-83a1-4745-87c0-526b4bef6d66)
+this diagram could be read from the top to the bottom,
+We tried to put the react component at the top,
+and the middle providers for services,
+At the bottom repositories and services classes.
+
 
 # Database
 ### Database Collection
 Notes roles are three owner, admin, student, and guest.
 and the owner is different from the admin, the owner can take dangerous actions like deleting admins, adding admins, delete the logs.
-![image](https://github.com/mosa-salman/robotics-program-portal/assets/55544612/82a100be-4c98-463f-bc72-fb14564abf8b)
+![image](https://github.com/mosa-salman/robotics-program-portal/assets/55544612/e89f1fbd-2be2-491e-948e-e221dc4b4f42)
